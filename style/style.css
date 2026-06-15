@@ -1,0 +1,83 @@
+/*Config gerais*/
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/*Config body*/
+
+header h1 {
+    color: #fff;
+    font: bolder 30pt Arial;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+body {
+    padding: 4% 40px;
+    background-color: #9c2113e0;
+    color: #fff;
+}
+/*Config div flogin*/
+.flogin {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+    width: 350px;
+}
+
+.flogin input[type="email"],
+.flogin input[type="password"]{
+    border: 0;
+    margin-bottom: 15px;
+    width: 100%;
+    border: 2px solid #000;
+    font-size: 16pt;
+    padding: 10px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.flogin label {
+    
+    position: absolute;
+    left: 12px;
+    top: 16px;
+    padding: 0 4px;
+    color: #000;
+    transition: 0.3s;
+    pointer-events: none;
+}
+/* Quando recebe foco */
+.flogin input:focus + label,
+/* Quando possui conteúdo */
+.flogin input:valid + label {
+    top: -13px;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+/*Config do link*/
+.flogin a {
+    font: bold 13pt Arial;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+}
+/*Config do button*/
+#btn-login {
+    margin: auto;
+    margin-bottom: 10px;
+    color: #000;
+    width: 100px;
+    padding: 4px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#btn-login:hover {
+    background-color: #000;
+    color: #fff;
+    transition: 0.3s;
+}
